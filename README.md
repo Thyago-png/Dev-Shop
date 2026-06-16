@@ -1,73 +1,45 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🛒 Dev Shop - E-commerce com React & TypeScript
 
-Currently, two official plugins are available:
+O **Dev Shop** é uma aplicação de e-commerce moderna desenvolvida para simular a navegação de uma loja virtual, listagem de produtos, visualização de detalhes dinâmicos e um sistema completo de gerenciamento de carrinho de compras com estados globais.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O projeto foi construído utilizando as seguintes ferramentas e bibliotecas:
 
-## Expanding the ESLint configuration
+* **React** (com Vite)
+* **TypeScript** (Tipagem estática e segurança no código)
+* **Tailwind CSS v4** (Estilização utilitária e responsiva)
+* **React Router DOM** (Gerenciamento de rotas e navegação dinâmica)
+* **React Icons** (Pacote de ícones modernos)
+* **React Hot Toast** (Notificações animadas de feedback ao usuário)
+* **Axios** (Integração e consumo de API)
+* **JSON Server** (Simulação de uma API RESTful com banco de dados local)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📦 Funcionalidades
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* [x] Listagem de produtos dinâmica consumindo API local.
+* [x] Página de detalhes de cada produto com parâmetros dinâmicos (`useParams`).
+* [x] Sistema de Contexto Global (`Context API`) para gerenciar o carrinho de compras.
+* [x] Validação para não duplicar itens no carrinho (incrementa a quantidade e atualiza o subtotal).
+* [x] Cálculo automatizado do valor total dos produtos com formatação em moeda brasileira (BRL).
+* [x] Remoção de itens ou decremento de quantidade direto no carrinho.
+* [x] Notificações toast estilizadas ao adicionar produtos.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🔧 Como Executar o Projeto Localmente
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Para rodar este projeto na sua máquina, você precisará ter o [Node.js](https://nodejs.org/) instalado. 
+Rodar o npm create vite@latest.
+Usar uma Api local fake e rodar com npx json-server db.json.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Como o projeto depende de uma API fake para carregar os produtos, você precisará rodar **dois terminais** simultaneamente.
+
+### 1. Clonar o repositório
+```bash
+git clone 
