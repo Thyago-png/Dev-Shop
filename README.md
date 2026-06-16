@@ -42,4 +42,4 @@ Como o projeto depende de uma API fake para carregar os produtos, você precisar
 
 ### 1. Clonar o repositório
 ```bash
-git clone 
+git clone https://github.com/Thyago-png/Dev-Shop.git
